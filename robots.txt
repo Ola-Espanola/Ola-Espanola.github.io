@@ -1,5 +1,12 @@
 User-agent: *
 Allow: /
 Disallow: /Doc/
+Disallow: /content/
+Disallow: /partials/
+Disallow: /scripts/
+Disallow: /*.md$
+Disallow: /_config.yml
+Disallow: /update-layout.cmd
+Disallow: /google-urls.txt
 
 Sitemap: https://ola-espanola.github.io/sitemap.xml
